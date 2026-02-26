@@ -1,0 +1,17 @@
+[
+    {
+        "name": "James",
+        "email": "james@example.com",
+        "photo_url": "https://image.idntimes.com/post/20251126/upload_cc24f1d9a6a1e5f12a5d96b46e6b639c_ad8f27b0-3529-4379-9ab2-c4abbe22fe97.jpg"
+    },
+    {
+        "name": "Lisa",
+        "email": "lisa@example.com",
+        "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNbWxsQVoaksjEq5zm8RFTk2tBZA-Xan6wcA&s"
+    },
+    {
+        "name": "Sunghoon",
+        "email": "sunghoon@example.com",
+        "photo_url": "https://static.promediateknologi.id/crop/0x0:0x0/0x0/webp/photo/p2/01/2026/01/25/IMG_20260125_073612-4277884683.jpg"
+    }
+]
